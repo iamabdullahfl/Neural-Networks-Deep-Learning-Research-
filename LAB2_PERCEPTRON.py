@@ -32,4 +32,4 @@ while e <= epochs:
         break
     e = e + 1
 
-print('Found after'+ e + 'epochs')
+print('Found after', e , 'epochs')

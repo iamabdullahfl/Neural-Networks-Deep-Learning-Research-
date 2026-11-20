@@ -53,7 +53,3 @@
 # model.save('project_ann.keras')
 
 
-dataset= pd.read_csv(path)
-pixels=dataset.iloc[:0]
-
-img=pixels.astype("float32")
