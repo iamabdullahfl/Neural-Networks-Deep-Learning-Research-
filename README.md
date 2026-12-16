@@ -4,6 +4,8 @@ A collection of Python and TensorFlow experiments exploring neural-network funda
 
 This repository is organized as a learning and experimentation lab: individual scripts demonstrate particular models or techniques, rather than one unified production application.
 
+![Experiment map](docs/experiment-map.svg)
+
 ## Topics and implementations
 
 | Topic | Representative files |
@@ -19,7 +21,7 @@ This repository is organized as a learning and experimentation lab: individual s
 | Graph neural networks | `Lab18_GNN.py` |
 | Interactive ML/game experiment | `Cartwheel game.py` |
 
-Saved `.keras` files are model artifacts produced by selected experiments. Image and CSV files support individual notebooks/scripts.
+Saved `.keras` files are model artifacts produced by selected experiments. Image and CSV files support individual scripts.
 
 ## Technology
 
@@ -61,7 +63,7 @@ Each script has its own data and execution assumptions. Review the selected file
 
 ## Data and reproducibility
 
-Some experiments expect local CSV/image datasets that are not included in the repository. In particular, `GANS.py` currently contains a machine-specific Windows dataset path; update that path or refactor it into a command-line/configuration value before running on another machine.
+Some experiments expect local CSV/image datasets that are not included in the repository. In particular, `GANS.py` contains a machine-specific Windows dataset path; update that path or refactor it into a command-line/configuration value before running on another machine.
 
 Do not assume that every saved model can be reproduced from the repository alone. Record dataset provenance, preprocessing, random seeds, training settings, and evaluation metrics when extending an experiment.
 
