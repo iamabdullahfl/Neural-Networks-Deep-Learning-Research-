@@ -4,8 +4,6 @@ A collection of Python and TensorFlow experiments exploring neural-network funda
 
 This repository is organized as a learning and experimentation lab: individual scripts demonstrate particular models or techniques, rather than one unified production application.
 
-![Experiment map](docs/experiment-map.svg)
-
 ## Topics and implementations
 
 | Topic | Representative files |
